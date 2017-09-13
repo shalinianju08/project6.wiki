@@ -1,0 +1,1 @@
+![Gemblue.png](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwig49OV2KHWAhUJPY8KHdH3BjQQjBwIBA&url=http%3A%2F%2Fsvn.mfgames.com%2FSprite3%2Fbranches%2Fpre-configure%2FAssets%2FPlanetCute%2FGem%2520Blue.png&psig=AFQjCNFwJ4zJ_EpNuK3baAGSFBo-_fRFpQ&ust=1505375829020982)Welcome to the project6 wiki!
